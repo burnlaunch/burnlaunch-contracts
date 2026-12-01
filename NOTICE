@@ -1,0 +1,9 @@
+OpenZeppelin Contracts and Contracts Upgradeable v5.6.1 (MIT), fetched at build time.
+https://github.com/OpenZeppelin/openzeppelin-contracts
+
+src/V4.sol contains TickMath.getSqrtPriceAtTick from Uniswap v4-core (MIT).
+https://github.com/Uniswap/v4-core
+
+src/FeeMarket.sol contains the rational approximation used by wadExp in solmate's
+SignedWadMath (file licensed MIT), credited there to Remco Bloemen.
+https://github.com/transmissions11/solmate

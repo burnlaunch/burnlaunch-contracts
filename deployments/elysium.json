@@ -1,0 +1,22 @@
+{
+  "chainId": 99901,
+  "rpc": "https://rpc.elysium.kinetiq.xyz",
+  "poolManager": "0xE2e105d3F7209A9DA11f83cCf3E7398a753823F1",
+  "factoryProxy": "0xc62715e55aA4AFf0731B352e79f740994a7FdA16",
+  "treasurySafe": "0xebcDCaC22E02C67Bc46dc084Db69f47324eFf65e",
+  "owner": "0x227a6b368040c7A30ab32C18B69bcCf793Fc09D7",
+  "contracts": {
+    "LaunchFactory": "0xb1c6fa9744416f6bb3ff39f3c9e37b4fcc676dd2",
+    "LaunchHook": "0xF46CE7Cfd1c627139Ae8A2E437c5f381Bcf6f8EC",
+    "LaunchToken": "0xe882bcb9c74f6c55a5df11cc098df9fdc40f1acf",
+    "FeeSplitter": "0xc69dddd45f6fc039278f2874ec86dc95c48c48c3",
+    "LaunchRouter": "0x863D6E2110fb9Bfc625ac25dA6ae3fDF304e2883",
+    "LaunchLens": "0x02680fF1f0ec5c27d3c1B4F8d8312f2ba6Bb82dC",
+    "LaunchpadRegistry": "0xE1c2e330237ce2539B5Da8571539aB8530690512",
+    "QuoteRegistry": "0x49EfC8CD28d32D17EE20E53185A5b73807596C9C",
+    "ProtocolFeeVault": "0x4D8Ad05123a383c0211B805068B2ba9A813F4063",
+    "FeeMarket": "0xC23aa49cae34B92Ead72019BF54C206a332ff35d",
+    "RouteFiller": "0x805d27fAA26f48bcdd1C4cA226d8Da5e3841a86E",
+    "BuybackFiller": "0x09384E6b3289c3a1beaff1f1d477161E4b1eB4DD"
+  }
+}
