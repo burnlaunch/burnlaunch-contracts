@@ -22,3 +22,7 @@ The current fee recipient of a coin can pass its fees to another address, lower 
 ## Reporting a problem
 
 Please report privately through GitHub: Security tab, "Report a vulnerability". Do not open a public issue for something that can be exploited.
+
+## Quantum Launch contracts
+
+`QuantumVault` and `QuantumLauncher` have no owner, no admin and no upgrade path. Nobody, including BurnLaunch, can move coins out of the vault: a withdrawal needs the depositor's wallet and their Winternitz signature. A lost passphrase cannot be recovered or reset. Rewards can be claimed with the wallet alone and are always paid to that wallet.

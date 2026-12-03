@@ -17,6 +17,8 @@
     "ProtocolFeeVault": "0x4D8Ad05123a383c0211B805068B2ba9A813F4063",
     "FeeMarket": "0xC23aa49cae34B92Ead72019BF54C206a332ff35d",
     "RouteFiller": "0x805d27fAA26f48bcdd1C4cA226d8Da5e3841a86E",
-    "BuybackFiller": "0x09384E6b3289c3a1beaff1f1d477161E4b1eB4DD"
+    "BuybackFiller": "0x09384E6b3289c3a1beaff1f1d477161E4b1eB4DD",
+    "QuantumVault": "0x87903D1155efb668adab246cd55775982Ac73469",
+    "QuantumLauncher": "0x43651E271885eB993d654344FC7F62cB98e542Cf"
   }
 }
